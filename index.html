@@ -1,8 +1,216 @@
-<div style="position: relative; width: 100%; height: 0; padding-top: 177.7778%;
- padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
- border-radius: 8px; will-change: transform;">
-  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
-    src="https://www.canva.com/design/DAHEybgqwaM/u-lDrvaK-ZhK_irNhmh1EQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
-  </iframe>
-</div>
-<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHEybgqwaM&#x2F;u-lDrvaK-ZhK_irNhmh1EQ&#x2F;watch?utm_content=DAHEybgqwaM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">THhe Wedding of Hera &amp; Ahmad</a> oleh DENI FADIL MAULANA
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Hera & Ahmad</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fdfaf7;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 500px;
+            background: #ffffff;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+            min-height: 100vh;
+        }
+
+        /* Canva Video */
+        .canva-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-top: 177.7778%;
+            overflow: hidden;
+            box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16);
+        }
+
+        .canva-wrapper iframe {
+            position: absolute;
+            width: 100%; height: 100%; top: 0; left: 0; border: none;
+        }
+
+        .section {
+            padding: 30px 25px;
+            text-align: center;
+            border-bottom: 1px solid #f5eee6;
+        }
+
+        h2 {
+            font-family: 'Georgia', serif;
+            color: #a68b6d;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        /* Gift Feature */
+        .gift-card {
+            background: #fdfcfb;
+            border: 1px dashed #a68b6d;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .gift-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .bank-name {
+            font-weight: bold;
+            color: #7a6e63;
+            font-size: 0.9em;
+        }
+
+        .acc-number {
+            font-size: 1.1em;
+            color: #4a4a4a;
+            margin: 5px 0;
+        }
+
+        .btn-copy {
+            background: #a68b6d;
+            color: white;
+            border: none;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.75em;
+            cursor: pointer;
+        }
+
+        /* Form Styling */
+        input, textarea {
+            width: 100%; padding: 12px; border: 1px solid #efe3d8;
+            border-radius: 8px; box-sizing: border-box; margin-top: 5px;
+        }
+
+        .btn-wa {
+            background-color: #25d366; color: white; padding: 15px;
+            border: none; border-radius: 30px; font-weight: bold;
+            width: 100%; display: flex; align-items: center;
+            justify-content: center; text-decoration: none; gap: 10px;
+            margin-top: 15px;
+        }
+
+        #music-control {
+            position: fixed; bottom: 20px; left: 20px;
+            width: 45px; height: 45px; background: rgba(166, 139, 109, 0.9);
+            color: white; border-radius: 50%; display: flex;
+            align-items: center; justify-content: center; z-index: 999;
+        }
+
+        .petal {
+            position: fixed; background-color: #ffdae0;
+            border-radius: 150% 0 150% 0; opacity: 0.6;
+            pointer-events: none; z-index: 1; animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10vh) rotate(0deg); }
+            100% { transform: translateY(110vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="music-control" onclick="togglePlay()">🎵</div>
+    <audio id="weddingSong" loop>
+        <source src="http://googleusercontent.com/file_content/0" type="audio/mpeg">
+    </audio>
+
+    <div class="main-container">
+        <div class="canva-wrapper">
+            <iframe loading="lazy" src="https://www.canva.com/design/DAHEybgqwaM/u-lDrvaK-ZhK_irNhmh1EQ/watch?embed" allowfullscreen></iframe>
+        </div>
+
+        <div class="section">
+            <h2>Kirim Kado Digital</h2>
+            <p style="font-size: 0.85em; color: #888; margin-bottom: 20px;">Doa restu Anda adalah kado terindah, namun jika ingin memberi lebih, silakan melalui saluran di bawah ini:</p>
+            
+            <div class="gift-card">
+                <div class="gift-info">
+                    <div>
+                        <span class="bank-name">DANA</span>
+                        <div class="acc-number" id="dana-num">08131545691</div>
+                        <small>Ahmad Hidayat</small>
+                    </div>
+                    <button class="btn-copy" onclick="copyText('08131545691')">Salin</button>
+                </div>
+            </div>
+
+            <div class="gift-card">
+                <div class="gift-info">
+                    <div>
+                        <span class="bank-name">BANK MUAMALAT</span>
+                        <div class="acc-number" id="muamalat-num">1170012747</div>
+                        <small>Herawati</small>
+                    </div>
+                    <button class="btn-copy" onclick="copyText('1170012747')">Salin</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Ucapan & Doa</h2>
+            <div style="text-align: left;">
+                <label style="font-size: 0.8em; font-weight: bold;">NAMA</label>
+                <input type="text" id="namaTamu" placeholder="Nama Anda">
+                <label style="font-size: 0.8em; font-weight: bold; margin-top: 10px; display: block;">PESAN</label>
+                <textarea id="pesanTamu" rows="3" placeholder="Tulis doa selamat..."></textarea>
+            </div>
+            <button onclick="kirimKeWhatsApp()" class="btn-wa">Kirim via WhatsApp</button>
+        </div>
+
+        <div style="padding: 20px; font-size: 0.7em; color: #ccc; text-align: center;">
+            Digital Invitation by Deni Fadil Maulana
+        </div>
+    </div>
+
+    <script>
+        const song = document.getElementById('weddingSong');
+        let isPlaying = false;
+
+        function togglePlay() {
+            if (isPlaying) { song.pause(); document.getElementById('music-control').innerHTML = "🔇"; }
+            else { song.play(); document.getElementById('music-control').innerHTML = "🎵"; }
+            isPlaying = !isPlaying;
+        }
+
+        function copyText(text) {
+            navigator.clipboard.writeText(text);
+            alert("Nomor rekening berhasil disalin!");
+        }
+
+        function kirimKeWhatsApp() {
+            const nama = document.getElementById('namaTamu').value;
+            const pesan = document.getElementById('pesanTamu').value;
+            if (!nama || !pesan) { alert("Mohon lengkapi nama dan pesan."); return; }
+            window.open(`https://api.whatsapp.com/send?phone=6283822004008&text=${encodeURIComponent('Halo Hera & Ahmad, saya ' + nama + '. ' + pesan)}`, '_blank');
+        }
+
+        function buatKelopak() {
+            const petal = document.createElement('div');
+            petal.classList.add('petal');
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.width = petal.style.height = Math.random() * 10 + 10 + 'px';
+            petal.style.animationDuration = Math.random() * 3 + 5 + 's';
+            document.body.appendChild(petal);
+            setTimeout(() => petal.remove(), 8000);
+        }
+        setInterval(buatKelopak, 500);
+    </script>
+</body>
+</html>
